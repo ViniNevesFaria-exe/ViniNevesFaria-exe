@@ -1,8 +1,8 @@
 # 🧑🏿‍💻 Vinicius Neves Faria 🎮
 
-**`Desenvolvedor FullStack (studying)`**
+**`Desenvolvedor (studying)`**
 
-- 📚 No presente momento estou cursando o 5º Semestre de Big Data no Agronegócio e alguns cursos à parte.
+- 📚 No presente momento estou cursando o 6º Semestre de Big Data no Agronegócio e alguns cursos à parte.
 - ⌚ Procuro desenvolver pequenos projetos no tempo livre.
 - 🧐 Gostaria de receber ajuda ou sugestões de como melhor me desenvolver.
 
